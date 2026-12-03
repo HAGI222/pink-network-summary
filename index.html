@@ -248,6 +248,12 @@ const C = {
         ['200–400', 'משתתפים ישירים'],
         ['100–150K €', 'משאבים והכנסות נוספים']
       ],
+      staffLabel: 'העובד הראשון · הצעה',
+      staff: [
+        ['התפקיד', 'אליאס, במשרה חלקית ובמקום: גיוס חברים ותורמים, מיפוי ארגונים ושיחות היכרות, בקשות מענק ותיאום הפעילות.'],
+        ['שניים עד שלושה אירועים', 'אירועים קטנים של העמותה, כל אחד לקהל יעד אחד: הגיל השלישי, החלמה מהתמכרויות, נשאי HIV ועוד. הקהל ייבחר אחרי פגישות ומחקר מול העמותות שפועלות בתחום.'],
+        ['יעד גיוס', 'חברים בדמי חבר שנתיים ותורמים חד פעמיים. מינימום של כ-12 אלף יורו בשנה, שמממן את המשרה. הכיוון: 30–40 אלף יורו.']
+      ],
       note: 'לוח הזמנים הוא הצעה לסדר הפעולות, והוא עוד לא סוכם עם השותפים.'
     },
     p3: {
@@ -329,6 +335,12 @@ const C = {
         ['200–400', 'direct participants'],
         ['€100–150K', 'in additional resources and income']
       ],
+      staffLabel: 'The first employee · proposal',
+      staff: [
+        ['The role', 'Elias, part-time and on site: recruiting members and donors, mapping organisations and introductory meetings, grant applications, and coordinating activity.'],
+        ['Two to three events', 'Small events run by the nonprofit, each for one target group: older people, recovery from addiction, people living with HIV and more. The group is chosen after meetings and research with organisations in the field.'],
+        ['Fundraising target', 'Members paying an annual fee, and one-off donors. A minimum of about €12,000 a year, which funds the position. The aim: €30–40K.']
+      ],
       note: 'The timeline is a proposed order of work and has not yet been agreed with the partners.'
     },
     p3: {
@@ -400,6 +412,10 @@ function page2(t){
     <div>
       <h2 class="sec">${p.quartersLabel}</h2>
       <div class="grid4 quarters">${p.quarters.map(q => `<div class="card"><p class="badge">${q[0]}</p><h3 class="phase">${q[1]}</h3><p>${q[2]}</p></div>`).join('')}</div>
+    </div>
+    <div>
+      <h2 class="sec">${p.staffLabel}</h2>
+      <div class="grid3">${p.staff.map(s => `<div class="card"><h3 class="phase">${s[0]}</h3><p>${s[1]}</p></div>`).join('')}</div>
     </div>
     <p class="note">${p.note}</p>`;
 }
